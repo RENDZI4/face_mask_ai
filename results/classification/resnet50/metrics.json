@@ -1,0 +1,19 @@
+{
+    "model": "resnet50",
+    "input_size": 224,
+    "epochs": 10,
+    "batch_size": 32,
+    "learning_rate": 0.0001,
+    "device": "cuda",
+    "classes": [
+        "improper_mask",
+        "no_mask",
+        "proper_mask"
+    ],
+    "test_accuracy": 0.9721115537848606,
+    "test_precision": 0.9721411298343234,
+    "test_recall": 0.9721115537848606,
+    "test_f1": 0.9720900274292591,
+    "avg_time_per_image_sec": 0.012179780766308546,
+    "model_size_mb": 90.00461101531982
+}

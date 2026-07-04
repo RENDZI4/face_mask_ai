@@ -1,0 +1,744 @@
+[
+    {
+        "datetime": "2026-06-27 20:52:28",
+        "filename": "02019_Mask_Mouth_Chin_jpg.rf.1dfa13509cdf9de3e47740071f21f9d9.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class": "improper_mask",
+                "class_ru": "Маска надета неправильно",
+                "confidence": 0.9137,
+                "box": [
+                    118.03,
+                    149.24,
+                    470.57,
+                    611.87
+                ]
+            }
+        ]
+    },
+    {
+        "datetime": "2026-06-27 20:55:58",
+        "filename": "00021_Mask_Mouth_Chin_jpg.rf.fc1c5e67f3f0bc2e77a8cd3415358aed.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class": "improper_mask",
+                "class_ru": "Маска надета неправильно",
+                "confidence": 0.9036,
+                "box": [
+                    128.38,
+                    108.52,
+                    491.96,
+                    599.67
+                ]
+            }
+        ]
+    },
+    {
+        "datetime": "2026-06-27 20:56:49",
+        "filename": "maksssksksss27_png.rf.92c4269ae9e5043479657239620933bb.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class": "proper_mask",
+                "class_ru": "Маска надета правильно",
+                "confidence": 0.9317,
+                "box": [
+                    253.46,
+                    173.79,
+                    405.72,
+                    373.33
+                ]
+            }
+        ]
+    },
+    {
+        "datetime": "2026-06-27 21:11:25",
+        "filename": "maksssksksss16_png.rf.85a3fb586e291d6bfd03335963863e5b.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class": "proper_mask",
+                "class_ru": "Маска надета правильно",
+                "confidence": 0.9339,
+                "box": [
+                    87.61,
+                    351.01,
+                    314.43,
+                    553.73
+                ]
+            }
+        ]
+    },
+    {
+        "datetime": "2026-06-27 21:17:59",
+        "filename": "maksssksksss140_png.rf.2b82c89b3dc7aba10b66215c565864ff.jpg",
+        "detections_count": 2,
+        "detections": [
+            {
+                "class": "proper_mask",
+                "class_ru": "Маска надета правильно",
+                "confidence": 0.9249,
+                "box": [
+                    338.2,
+                    278.41,
+                    539.17,
+                    608.38
+                ]
+            },
+            {
+                "class": "proper_mask",
+                "class_ru": "Маска надета правильно",
+                "confidence": 0.9184,
+                "box": [
+                    41.05,
+                    172.05,
+                    306.29,
+                    584.15
+                ]
+            }
+        ]
+    },
+    {
+        "datetime": "2026-06-27 21:22:58",
+        "filename": "12_Group_Group_12_Group_Group_12_204_jpg.rf.efa586e3b8ac1d1243be9f417b7ffdc8.jpg",
+        "detections_count": 25,
+        "detections": [
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8972,
+                "box": [
+                    343.33,
+                    57.98,
+                    364.7,
+                    90.84
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8794,
+                "box": [
+                    421.63,
+                    163.29,
+                    451.04,
+                    208.21
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8704,
+                "box": [
+                    281.67,
+                    143.27,
+                    310.33,
+                    192.68
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8617,
+                "box": [
+                    367.25,
+                    42.67,
+                    386.36,
+                    73.53
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8591,
+                "box": [
+                    311.38,
+                    58.83,
+                    330.28,
+                    91.51
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8501,
+                "box": [
+                    359.75,
+                    171.81,
+                    386.35,
+                    211.94
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8446,
+                "box": [
+                    327.71,
+                    91.71,
+                    352.22,
+                    130.05
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8412,
+                "box": [
+                    399.14,
+                    70.9,
+                    419.99,
+                    104.29
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8385,
+                "box": [
+                    198.71,
+                    183.4,
+                    224.81,
+                    224.96
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8312,
+                "box": [
+                    388.84,
+                    133.43,
+                    410.08,
+                    167.27
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8301,
+                "box": [
+                    437.93,
+                    114.66,
+                    460.61,
+                    150.4
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8278,
+                "box": [
+                    240.75,
+                    38.99,
+                    261.24,
+                    71.6
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8235,
+                "box": [
+                    217.58,
+                    154.58,
+                    241.95,
+                    190.96
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8209,
+                "box": [
+                    144.01,
+                    109.42,
+                    167.66,
+                    146.53
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8126,
+                "box": [
+                    434.43,
+                    62.41,
+                    454.02,
+                    92.65
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8089,
+                "box": [
+                    180.17,
+                    72.48,
+                    203.47,
+                    106.27
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8068,
+                "box": [
+                    205.32,
+                    118.28,
+                    227.42,
+                    154.06
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8056,
+                "box": [
+                    371.03,
+                    99.8,
+                    391.79,
+                    132.78
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8042,
+                "box": [
+                    452.6,
+                    79.79,
+                    472.03,
+                    111.43
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.801,
+                "box": [
+                    499.87,
+                    158.08,
+                    530.45,
+                    210.0
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.7994,
+                "box": [
+                    208.31,
+                    50.94,
+                    230.39,
+                    86.18
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.7912,
+                "box": [
+                    156.51,
+                    159.85,
+                    179.36,
+                    196.28
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.7783,
+                "box": [
+                    248.46,
+                    112.55,
+                    270.29,
+                    145.17
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.7615,
+                "box": [
+                    413.37,
+                    101.07,
+                    435.76,
+                    133.15
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.7035,
+                "box": [
+                    270.26,
+                    43.52,
+                    290.05,
+                    72.54
+                ]
+            }
+        ]
+    },
+    {
+        "datetime": "2026-06-27 21:24:56",
+        "filename": "02341_Mask_Mouth_Chin_jpg.rf.6b48ea26460768b2a997926476f20aaf.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class": "improper_mask",
+                "class_ru": "Маска надета неправильно",
+                "confidence": 0.9231,
+                "box": [
+                    136.2,
+                    172.36,
+                    477.74,
+                    577.07
+                ]
+            }
+        ]
+    },
+    {
+        "datetime": "2026-06-27 21:31:42",
+        "filename": "maksssksksss194_png.rf.07664bdce8ce416cd79e9b80ca827418.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class": "proper_mask",
+                "class_ru": "Маска надета правильно",
+                "confidence": 0.6071,
+                "box": [
+                    295.63,
+                    170.85,
+                    319.38,
+                    208.64
+                ]
+            }
+        ]
+    },
+    {
+        "datetime": "2026-06-27 21:32:19",
+        "filename": "10363_Mask_Mouth_Chin_jpg.rf.39f454bbabd4136152c3c7b480e37a4d.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class": "improper_mask",
+                "class_ru": "Маска надета неправильно",
+                "confidence": 0.9242,
+                "box": [
+                    104.07,
+                    145.79,
+                    479.88,
+                    625.16
+                ]
+            }
+        ]
+    },
+    {
+        "datetime": "2026-06-27 21:32:38",
+        "filename": "maksssksksss140_png.rf.2b82c89b3dc7aba10b66215c565864ff.jpg",
+        "detections_count": 2,
+        "detections": [
+            {
+                "class": "proper_mask",
+                "class_ru": "Маска надета правильно",
+                "confidence": 0.9249,
+                "box": [
+                    338.2,
+                    278.41,
+                    539.17,
+                    608.38
+                ]
+            },
+            {
+                "class": "proper_mask",
+                "class_ru": "Маска надета правильно",
+                "confidence": 0.9184,
+                "box": [
+                    41.05,
+                    172.05,
+                    306.29,
+                    584.15
+                ]
+            }
+        ]
+    },
+    {
+        "datetime": "2026-06-27 21:35:01",
+        "filename": "maksssksksss72_png.rf.a276f1c809f2674e44074ad0173b6a49.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.9828,
+                "box": [
+                    239.18,
+                    277.97,
+                    437.91,
+                    463.74
+                ]
+            }
+        ]
+    },
+    {
+        "datetime": "2026-06-27 21:36:02",
+        "filename": "00021_Mask_Mouth_Chin_jpg.rf.fc1c5e67f3f0bc2e77a8cd3415358aed.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class": "improper_mask",
+                "class_ru": "Маска надета неправильно",
+                "confidence": 0.9036,
+                "box": [
+                    128.38,
+                    108.52,
+                    491.96,
+                    599.67
+                ]
+            }
+        ]
+    },
+    {
+        "datetime": "2026-06-27 21:36:45",
+        "filename": "10039_Mask_Mouth_Chin_jpg.rf.30b7c6b0595f480c8419ee19270ccd30.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class": "improper_mask",
+                "class_ru": "Маска надета неправильно",
+                "confidence": 0.9206,
+                "box": [
+                    174.15,
+                    148.18,
+                    519.86,
+                    597.4
+                ]
+            }
+        ]
+    },
+    {
+        "datetime": "2026-07-04 14:19:39",
+        "filename": "maksssksksss72_png.rf.a276f1c809f2674e44074ad0173b6a49.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.9828,
+                "box": [
+                    239.18,
+                    277.97,
+                    437.91,
+                    463.74
+                ]
+            }
+        ]
+    },
+    {
+        "datetime": "2026-07-04 14:20:28",
+        "filename": "02367_Mask_Mouth_Chin_jpg.rf.684b42ce523545fe876f587f70ed9ffa.jpg",
+        "detections_count": 2,
+        "detections": [
+            {
+                "class": "improper_mask",
+                "class_ru": "Маска надета неправильно",
+                "confidence": 0.9034,
+                "box": [
+                    195.78,
+                    147.85,
+                    542.68,
+                    611.42
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.2792,
+                "box": [
+                    590.52,
+                    144.22,
+                    640.0,
+                    608.46
+                ]
+            }
+        ]
+    },
+    {
+        "datetime": "2026-07-04 14:22:26",
+        "filename": "01246_Mask_Mouth_Chin_jpg.rf.c0bf0ed96e2ea97ee23a5559c756eda8.jpg",
+        "detections_count": 1,
+        "detections": [
+            {
+                "class": "improper_mask",
+                "class_ru": "Маска надета неправильно",
+                "confidence": 0.9279,
+                "box": [
+                    141.57,
+                    162.91,
+                    494.37,
+                    609.58
+                ]
+            }
+        ]
+    },
+    {
+        "datetime": "2026-07-04 14:22:42",
+        "filename": "23_Shoppers_Shoppers_23_157_jpg.rf.1e01c03f81c8cb362d1a1cd54576353d.jpg",
+        "detections_count": 8,
+        "detections": [
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8494,
+                "box": [
+                    305.66,
+                    101.82,
+                    334.19,
+                    149.88
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8421,
+                "box": [
+                    237.56,
+                    104.41,
+                    266.85,
+                    152.81
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8185,
+                "box": [
+                    460.83,
+                    90.31,
+                    493.29,
+                    140.64
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8128,
+                "box": [
+                    520.12,
+                    100.96,
+                    549.18,
+                    149.68
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8124,
+                "box": [
+                    101.07,
+                    103.99,
+                    135.1,
+                    151.9
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8056,
+                "box": [
+                    171.68,
+                    85.2,
+                    204.07,
+                    142.09
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.8025,
+                "box": [
+                    41.44,
+                    94.25,
+                    74.24,
+                    146.39
+                ]
+            },
+            {
+                "class": "no_mask",
+                "class_ru": "Маска отсутствует",
+                "confidence": 0.7747,
+                "box": [
+                    364.46,
+                    84.76,
+                    397.43,
+                    137.53
+                ]
+            }
+        ]
+    },
+    {
+        "datetime": "2026-07-04 14:23:03",
+        "filename": "maksssksksss92_png.rf.9e4b1d6ef5d28481bbd36cbeb89ca01c.jpg",
+        "detections_count": 5,
+        "detections": [
+            {
+                "class": "proper_mask",
+                "class_ru": "Маска надета правильно",
+                "confidence": 0.8534,
+                "box": [
+                    276.68,
+                    180.29,
+                    401.0,
+                    359.7
+                ]
+            },
+            {
+                "class": "proper_mask",
+                "class_ru": "Маска надета правильно",
+                "confidence": 0.8025,
+                "box": [
+                    18.54,
+                    334.34,
+                    61.03,
+                    415.87
+                ]
+            },
+            {
+                "class": "proper_mask",
+                "class_ru": "Маска надета правильно",
+                "confidence": 0.7125,
+                "box": [
+                    187.8,
+                    257.33,
+                    236.53,
+                    366.21
+                ]
+            },
+            {
+                "class": "proper_mask",
+                "class_ru": "Маска надета правильно",
+                "confidence": 0.5123,
+                "box": [
+                    135.1,
+                    289.54,
+                    171.27,
+                    352.12
+                ]
+            },
+            {
+                "class": "proper_mask",
+                "class_ru": "Маска надета правильно",
+                "confidence": 0.481,
+                "box": [
+                    504.06,
+                    200.71,
+                    558.5,
+                    343.87
+                ]
+            }
+        ]
+    }
+]

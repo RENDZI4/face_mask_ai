@@ -1,0 +1,19 @@
+{
+    "model": "efficientnet_b0",
+    "input_size": 224,
+    "epochs": 10,
+    "batch_size": 32,
+    "learning_rate": 0.0001,
+    "device": "cuda",
+    "classes": [
+        "improper_mask",
+        "no_mask",
+        "proper_mask"
+    ],
+    "test_accuracy": 0.9760956175298805,
+    "test_precision": 0.9766744561810873,
+    "test_recall": 0.9760956175298805,
+    "test_f1": 0.9761615759779809,
+    "avg_time_per_image_sec": 0.010818333264841027,
+    "model_size_mb": 15.591374397277832
+}

@@ -1,0 +1,19 @@
+{
+    "model": "mobilenet_v3_small",
+    "input_size": 224,
+    "epochs": 10,
+    "batch_size": 32,
+    "learning_rate": 0.0001,
+    "device": "cuda",
+    "classes": [
+        "improper_mask",
+        "no_mask",
+        "proper_mask"
+    ],
+    "test_accuracy": 0.9681274900398407,
+    "test_precision": 0.9686021858443143,
+    "test_recall": 0.9681274900398407,
+    "test_f1": 0.96819321886471,
+    "avg_time_per_image_sec": 0.010873985005564898,
+    "model_size_mb": 5.933402061462402
+}

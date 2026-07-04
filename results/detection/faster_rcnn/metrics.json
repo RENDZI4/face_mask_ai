@@ -1,0 +1,20 @@
+{
+    "model": "faster_rcnn_resnet50_fpn",
+    "input_size": 640,
+    "epochs": 10,
+    "batch_size": 2,
+    "learning_rate": 0.0001,
+    "device": "cuda",
+    "classes": [
+        "improper_mask",
+        "no_mask",
+        "proper_mask"
+    ],
+    "test_precision": 0.8930131004366813,
+    "test_recall": 0.8147410358565738,
+    "test_f1": 0.8520833333333334,
+    "false_positives": 49,
+    "false_negatives": 93,
+    "avg_time_per_image_sec": 0.027863766696002032,
+    "model_size_mb": 158.095778465271
+}

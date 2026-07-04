@@ -1,0 +1,7 @@
+﻿type,file,ground_truth,prediction,tp,fp,fn,saved_to
+success,00014_Mask_Mouth_Chin_jpg.rf.f7f2396331ede37f1286c247910069ee.jpg,"improper_mask, no_mask","no_mask (0.96), improper_mask (0.92)",2,0,0,results\examples_success\success_1_00014_Mask_Mouth_Chin_jpg.rf.f7f2396331ede37f1286c247910069ee.jpg
+success,00021_Mask_Mouth_Chin_jpg.rf.fc1c5e67f3f0bc2e77a8cd3415358aed.jpg,improper_mask,improper_mask (0.90),1,0,0,results\examples_success\success_2_00021_Mask_Mouth_Chin_jpg.rf.fc1c5e67f3f0bc2e77a8cd3415358aed.jpg
+success,00025_Mask_Mouth_Chin_jpg.rf.aa75c41785859f9523c676a113caf5a6.jpg,improper_mask,improper_mask (0.92),1,0,0,results\examples_success\success_3_00025_Mask_Mouth_Chin_jpg.rf.aa75c41785859f9523c676a113caf5a6.jpg
+error,01028_Mask_Mouth_Chin_jpg.rf.c562a12b7e9316331c54914bf8f75390.jpg,improper_mask,"improper_mask (0.94), no_mask (0.70)",1,1,0,results\examples_errors\error_1_01028_Mask_Mouth_Chin_jpg.rf.c562a12b7e9316331c54914bf8f75390.jpg
+error,01163_Mask_Mouth_Chin_jpg.rf.60463c50a6e5fe52147174db4bd6d1ee.jpg,"improper_mask, no_mask",improper_mask (0.90),1,0,1,results\examples_errors\error_2_01163_Mask_Mouth_Chin_jpg.rf.60463c50a6e5fe52147174db4bd6d1ee.jpg
+error,01437_Mask_Mouth_Chin_jpg.rf.3baaadee2a39136764ec20423c18ebf1.jpg,improper_mask,"improper_mask (0.90), no_mask (0.70), no_mask (0.58)",1,2,0,results\examples_errors\error_3_01437_Mask_Mouth_Chin_jpg.rf.3baaadee2a39136764ec20423c18ebf1.jpg
